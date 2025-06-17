@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @victoryobieke
 - 👀 I’m interested in structure preserving neural networks for non linear optical phenomenon alongside Mathematical theory.
-- 🌱 I’m currently learning Machine learning and Deep learning
+- 🌱 I’m working on learning Machine learning and Deep learning models for wave propagation in nonlinear materials
 - 💞️ I’m looking to collaborate on interdisciplinary research.
 - 📫 You can reach me on victoryadaora@gmail.com
 - 😄 Pronouns: she/her.
